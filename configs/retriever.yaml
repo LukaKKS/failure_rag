@@ -1,0 +1,14 @@
+# Retriever 설정
+
+# FAISS 인덱스 경로
+index_dir: "./data/indices/contriever"
+
+# 검색 설정
+top_k: 5
+
+# Contriever 모델
+model_name: "facebook/contriever-msmarco"
+
+
+
+

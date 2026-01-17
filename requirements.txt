@@ -1,0 +1,17 @@
+# Wiki DPR 데이터셋 로드를 위한 호환 버전
+datasets==2.14.0
+pyarrow==14.0.1
+numpy<2  # NumPy 1.x 필수 (pyarrow 14.0.1 호환성)
+pandas<2.2.0  # NumPy 1.x 호환
+fsspec==2023.6.0  # datasets 2.14 + glob 호환
+huggingface_hub<0.20.0  # datasets 2.14 호환
+
+# 기타 라이브러리
+transformers>=4.30.0
+torch>=2.0.0
+faiss-cpu>=1.7.4
+tqdm>=4.65.0
+openai>=1.0.0  # LLM API
+sentence-transformers>=2.2.0  # Failure encoder
+pyyaml>=6.0  # Config 파일
+python-dotenv>=1.0.0  # .env 파일 로드

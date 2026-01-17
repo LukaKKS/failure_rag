@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+.eggs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 큰 데이터 파일 (Git에 올리면 안 됨)
+data/indices/*/docstore.jsonl
+data/indices/*/index.faiss
+data/indices/*/docstore.pkl
+*.faiss
+hf_cache/
+
+# 로그 및 임시 파일
+*.log
+.DS_Store
+Thumbs.db
+
+# 환경 변수
+.env
+.env.local
+
+# Jupyter
+.ipynb_checkpoints/

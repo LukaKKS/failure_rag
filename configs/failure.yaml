@@ -1,0 +1,24 @@
+# Failure Analysis 설정
+
+# Failure identifier 모드
+mode: "hybrid"  # "llm", "rule", "hybrid"
+
+# LLM 설정 (mode="llm" or "hybrid"일 때)
+model: "gpt-3.5-turbo"
+max_tokens: 256
+
+# Failure encoder
+encoder_model: "sentence-transformers/all-MiniLM-L6-v2"
+
+# Memory 설정
+memory_max_size: 1000
+memory_save_path: "./outputs/failure_memory.pkl"
+
+# Distillation 설정
+enable_distillation: true
+similarity_threshold: 0.7
+max_examples: 2
+
+
+
+

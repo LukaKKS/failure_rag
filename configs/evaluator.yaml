@@ -1,0 +1,14 @@
+# Evaluator 설정
+
+# Risk score 가중치
+alpha: 0.4  # confidence 가중치
+beta: 0.3   # consistency 가중치
+gamma: 0.3  # doc_conflict 가중치
+
+# Adaptive threshold
+m: 1.0  # 표준편차 multiplier (유일 하이퍼파라미터)
+history_size: 100  # risk score history 크기
+
+
+
+

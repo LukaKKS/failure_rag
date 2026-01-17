@@ -1,0 +1,20 @@
+# 실험 설정
+
+# 데이터셋
+dataset: "triviaqa"  # "triviaqa", "popqa", "arc", "alce_asqa"
+dataset_path: "./data/datasets/triviaqa"
+split: "validation"
+max_samples: null  # null = 전체, 숫자 = 샘플링
+
+# 출력
+output_dir: "./outputs"
+save_predictions: true
+save_logs: true
+
+# 시스템
+seed: 42
+verbose: true
+
+
+
+
